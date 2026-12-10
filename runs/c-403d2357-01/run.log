@@ -1,0 +1,10 @@
+2026-11-29T16:50:16.226+00:00 START command=D:\Research\.venv\Scripts\python.exe -X utf8 D:\Research\scripts\run_tree_variant.py --output-dir D:\Research\runs\c-403d2357-01 --max-depth 3 --min-samples-leaf 100 --prior-dir D:\Research\runs\c-b61fe777-01
+2026-11-29T16:50:17.158+00:00 [1/4] config.json, requirements-lock.txt | Python 3.14.4 | synthetic encoder checks passed: {"missing_indicator": [1.0, 0.0], "unseen_category": [0.0, 0.0]}
+2026-11-29T16:50:17.362+00:00 [2/4] check_data.py exit_code=0
+train: 6093 rows, 2023-06-15 .. 2024-05-01
+validation: 1895 rows, 2024-05-02 .. 2024-05-20
+test: 1935 rows, 2024-05-21 .. 2024-06-14
+OK: dataset checksum, numeric target, complete disjoint chronological split
+2026-11-29T16:50:17.443+00:00 [3/4] predictions.csv, metrics.json | RMSE variant=108.0833726479385 | bound=107.1485484650174 | not_supported
+2026-11-29T16:50:17.817+00:00 [4/4] plots/dashboard.png
+2026-11-29T16:50:17.819+00:00 FINISH status=succeeded exit_code=0 elapsed_seconds=1.593

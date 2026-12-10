@@ -1,0 +1,145 @@
+{
+  "command": "D:\\Research\\.venv\\Scripts\\python.exe -X utf8 D:\\Research\\scripts\\run_tree_variant.py --output-dir D:\\Research\\runs\\c-403d2357-01 --max-depth 3 --min-samples-leaf 100 --prior-dir D:\\Research\\runs\\c-b61fe777-01",
+  "argv": [
+    "D:\\Research\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "D:\\Research\\scripts\\run_tree_variant.py",
+    "--output-dir",
+    "D:\\Research\\runs\\c-403d2357-01",
+    "--max-depth",
+    "3",
+    "--min-samples-leaf",
+    "100",
+    "--prior-dir",
+    "D:\\Research\\runs\\c-b61fe777-01"
+  ],
+  "wall_clock_limit_seconds": 120,
+  "cwd": "D:\\Research",
+  "checker_command": [
+    "D:\\Research\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/check_data.py"
+  ],
+  "python_version": "3.14.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "cloudpickle": "3.1.3",
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fonttools": "4.69.1",
+    "joblib": "1.6.0",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.11.2",
+    "narwhals": "2.29.0",
+    "numpy": "2.5.5",
+    "packaging": "26.4",
+    "pandas": "2.3.3",
+    "pillow": "13.0.0",
+    "pip": "26.0.1",
+    "pyparsing": "3.3.3",
+    "python-dateutil": "4.0.0",
+    "pytz": "2026.6",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0",
+    "tzdata": "2026.6"
+  },
+  "device": "CPU",
+  "data": "data\\advertising.csv",
+  "protocol": "data\\protocol.json",
+  "protocol_version": 1,
+  "dataset_sha256": "51943444068eced10207ee2a42785fe3eeaf95ff5bc1a26982146fa6cf6f43a9",
+  "splits": {
+    "train": 6093,
+    "validation": 1895
+  },
+  "target": "wCTR (%)",
+  "target_scale": "raw percent",
+  "metric_units": "percentage points",
+  "baseline": "unweighted arithmetic mean of all training targets, including zeros",
+  "tree_parameters": {
+    "criterion": "squared_error",
+    "splitter": "best",
+    "max_depth": 3,
+    "min_samples_split": 2,
+    "min_samples_leaf": 100,
+    "min_weight_fraction_leaf": 0.0,
+    "max_features": null,
+    "random_state": 42,
+    "max_leaf_nodes": null,
+    "min_impurity_decrease": 0.0,
+    "ccp_alpha": 0.0,
+    "monotonic_cst": null
+  },
+  "sample_weight": null,
+  "calendar_features": {
+    "month": "1–12",
+    "weekday": "0 (Monday)–6 (Sunday)"
+  },
+  "categorical_features": [
+    "Группа",
+    "Тип площадки",
+    "Формат",
+    "Размер изображения",
+    "Тип устройства",
+    "Пол",
+    "Категория таргетинга",
+    "Упоминание брендов",
+    "Уровень платежеспособности",
+    "Возраст"
+  ],
+  "excluded_from_inputs": [
+    "row_id",
+    "Заголовок",
+    "Текст",
+    "wCTR (%)"
+  ],
+  "encoder": {
+    "fit_split": "train",
+    "handle_unknown": "ignore",
+    "drop": null,
+    "sparse_output": true,
+    "min_frequency": null,
+    "max_categories": null,
+    "missing_inputs": [
+      "empty",
+      "whitespace only",
+      "-"
+    ],
+    "missing_category": "missing:",
+    "nonmissing_value_prefix": "value:",
+    "synthetic_checks": {
+      "missing_indicator": [
+        1.0,
+        0.0
+      ],
+      "unseen_category": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "primary_metric": "RMSE",
+  "minimum_relative_rmse_reduction": 0.01,
+  "decision_rule": "variant_rmse <= 0.99 * reference_rmse before rounding; reference is the lowest validation RMSE among all earlier solutions",
+  "earlier_solutions": [
+    {
+      "label": "Постоянный прогноз",
+      "run": "c-b61fe777-01",
+      "rmse": 108.23085703537112
+    },
+    {
+      "label": "Дерево: глубина 3, лист 20",
+      "run": "c-b61fe777-01",
+      "rmse": 108.29303036242548
+    }
+  ],
+  "reference": {
+    "label": "Постоянный прогноз",
+    "run": "c-b61fe777-01",
+    "rmse": 108.23085703537112
+  },
+  "variant_rmse_upper_bound": 107.1485484650174
+}

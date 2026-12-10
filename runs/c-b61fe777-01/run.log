@@ -1,0 +1,11 @@
+2026-11-29T15:08:30.112+00:00 START command=D:\Research\.venv\Scripts\python.exe -X utf8 D:\Research\scripts\run_tree_baseline.py --output-dir D:\Research\runs\c-b61fe777-01 --timeout-seconds 600 | wall_clock_limit_seconds=600
+2026-11-29T15:08:31.112+00:00 [1/4] config.json, requirements-lock.txt | Python 3.14.4 | synthetic encoder checks passed: {"missing_indicator": [1.0, 0.0], "unseen_category": [0.0, 0.0]}
+2026-11-29T15:08:31.310+00:00 [2/4] check_data.py exit_code=0
+train: 6093 rows, 2023-06-15 .. 2024-05-01
+validation: 1895 rows, 2024-05-02 .. 2024-05-20
+test: 1935 rows, 2024-05-21 .. 2024-06-14
+OK: dataset checksum, numeric target, complete disjoint chronological split
+2026-11-29T15:08:31.374+00:00 Distinct dates | train=57 | validation=19
+2026-11-29T15:08:31.391+00:00 [3/4] predictions.csv (1895 validation rows), metrics.json | RMSE baseline=108.23085703537112, tree=108.29303036242548 | threshold decision=not_supported
+2026-11-29T15:08:31.705+00:00 [4/4] plots/dashboard.png | validation absolute-error ECDFs
+2026-11-29T15:08:31.884+00:00 FINISH status=succeeded exit_code=0 elapsed_seconds=1.773

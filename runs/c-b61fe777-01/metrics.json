@@ -1,0 +1,40 @@
+{
+  "validation_count": 1895,
+  "units": "percentage points",
+  "models": {
+    "baseline": {
+      "rmse": 108.23085703537112,
+      "mae": 32.084491166168014
+    },
+    "tree": {
+      "rmse": 108.29303036242548,
+      "mae": 31.422096278550548
+    }
+  },
+  "groups": {
+    "zero": {
+      "count": 1650,
+      "mae": {
+        "baseline": 15.115722960774658,
+        "tree": 14.47389119439877
+      }
+    },
+    "positive": {
+      "count": 245,
+      "mae": {
+        "baseline": 146.3639505086131,
+        "tree": 145.5630692942666
+      }
+    }
+  },
+  "decision": {
+    "minimum_relative_rmse_reduction": 0.01,
+    "tree_rmse_upper_bound": 107.1485484650174,
+    "relative_rmse_reduction": -0.0005744510277143622,
+    "supported": false,
+    "status": "not_supported"
+  },
+  "training_mean": 15.11572296077466,
+  "tree_depth": 3,
+  "tree_leaves": 6
+}

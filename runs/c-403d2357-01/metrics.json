@@ -1,0 +1,36 @@
+{
+  "split": "validation",
+  "validation_count": 1895,
+  "zero_count": 1650,
+  "positive_count": 245,
+  "units": "percentage points",
+  "variant_label": "Дерево: глубина 3, лист 100",
+  "models": {
+    "baseline": {
+      "rmse": 108.23085703537112,
+      "mae": 32.084491166168014,
+      "mae_zero": 15.115722960774658,
+      "mae_positive": 146.3639505086131
+    },
+    "variant": {
+      "rmse": 108.0833726479385,
+      "mae": 32.657036600859406,
+      "mae_zero": 16.378928706288065,
+      "mae_positive": 142.28511017654398
+    }
+  },
+  "tree_depth": 3,
+  "tree_leaves": 6,
+  "largest_prediction": 35.125320512820515,
+  "decision": {
+    "reference": {
+      "label": "Постоянный прогноз",
+      "run": "c-b61fe777-01",
+      "rmse": 108.23085703537112
+    },
+    "variant_rmse_upper_bound": 107.1485484650174,
+    "relative_rmse_reduction": 0.0013626833554908346,
+    "supported": false,
+    "status": "not_supported"
+  }
+}

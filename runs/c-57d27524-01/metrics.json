@@ -1,0 +1,36 @@
+{
+  "split": "validation",
+  "validation_count": 1895,
+  "zero_count": 1650,
+  "positive_count": 245,
+  "units": "percentage points",
+  "variant_label": "Дерево: глубина 6, лист 20",
+  "models": {
+    "baseline": {
+      "rmse": 108.23085703537112,
+      "mae": 32.084491166168014,
+      "mae_zero": 15.115722960774658,
+      "mae_positive": 146.3639505086131
+    },
+    "variant": {
+      "rmse": 108.02808594582191,
+      "mae": 33.334259316840935,
+      "mae_zero": 17.32868809530181,
+      "mae_positive": 141.12688182924725
+    }
+  },
+  "tree_depth": 6,
+  "tree_leaves": 19,
+  "largest_prediction": 74.69250000000001,
+  "decision": {
+    "reference": {
+      "label": "Дерево: глубина 3, лист 100",
+      "run": "c-403d2357-01",
+      "rmse": 108.0833726479385
+    },
+    "variant_rmse_upper_bound": 107.00253892145912,
+    "relative_rmse_reduction": 0.0005115190316707929,
+    "supported": false,
+    "status": "not_supported"
+  }
+}

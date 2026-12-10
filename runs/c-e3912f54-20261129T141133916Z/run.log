@@ -1,0 +1,29 @@
+2026-11-29T14:15:52.131+00:00 START command=D:\Research\.venv\Scripts\python.exe -X utf8 scripts/run_tree_baseline.py --output-dir D:\Research\runs\c-e3912f54-20261129T141133916Z --timeout-seconds 600 | wall_clock_limit_seconds=600
+2026-11-29T14:15:53.616+00:00 [1/4] config.json, requirements-lock.txt | Python 3.14.4 | synthetic encoder checks passed: {"missing_indicator": [1.0, 0.0], "unseen_category": [0.0, 0.0]}
+2026-11-29T14:15:53.815+00:00 [2/4] check_data.py exit_code=0
+train: 6093 rows, 2023-06-15 .. 2024-05-01
+validation: 1895 rows, 2024-05-02 .. 2024-05-20
+test: 1935 rows, 2024-05-21 .. 2024-06-14
+OK: dataset checksum, numeric target, complete disjoint chronological split
+2026-11-29T14:15:53.881+00:00 Distinct dates | train=57 | validation=19
+2026-11-29T14:15:53.912+00:00 Traceback (most recent call last):
+  File "D:\Research\scripts\run_tree_baseline.py", line 280, in experiment
+    write_json(output_dir / "metrics.json", metrics)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Research\scripts\run_tree_baseline.py", line 58, in write_json
+    json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + "\n",
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\json\__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Python314\Lib\json\encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Python314\Lib\json\encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Python314\Lib\json\encoder.py", line 182, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type int64 is not JSON serializable
+when serializing dict item 'tree_leaves'
+2026-11-29T14:15:54.038+00:00 FAILED RuntimeError: Experiment worker exited with code 1. See traceback above.
+2026-11-29T14:15:54.040+00:00 FINISH status=failed exit_code=1 elapsed_seconds=1.910
